@@ -1,0 +1,23 @@
+name: hive_ecommerce_offline
+description: A mobile-only offline e-commerce app using Hive for storage.
+publish_to: 'none'
+version: 0.1.0+1
+environment:
+  sdk: '>=2.17.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  provider: ^6.0.5
+  flutter_secure_storage: ^8.0.0
+  crypto: ^3.0.2
+  uuid: ^3.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
